@@ -41,3 +41,4 @@ timestamp,bug_title,generation_time_s,upload_time_s,total_time_s
 2026-10-13T21:00:08.398Z,Meridian suffix 'AM'/'PM' incorrect after time change,0.0,0.4,0.4
 2026-10-15T19:24:50.987Z,Changes to group assignment are not saved and revert to the previous group,0.0,1.4,1.4
 2026-10-21T21:34:03.247Z,Restricted scenes can still be edited or deleted,0.0,1.5,1.5
+2026-10-21T22:01:25.727Z,Inconsistent behavior when changing accounts with a user without sites across Android and iOS,0.0,2.4,2.4
