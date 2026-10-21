@@ -1,0 +1,16 @@
+{
+  "title": "Restricted scenes can still be edited or deleted",
+  "description": "When the 'restricted scenes' option is enabled in the facepack, users are still able to edit or delete scenes, which should be prevented and result in a warning message.",
+  "steps": [
+    "Navigate to the facepack.",
+    "Enable the 'restricted scenes' option.",
+    "Open the app in network or cloud mode.",
+    "Attempt to create, edit, or delete a scene.",
+    "Observe that scenes can be edited or deleted."
+  ],
+  "actual": "Scenes can be edited or deleted even when the 'restricted scenes' option is enabled.",
+  "expected": "User should not be able to perform any edit, create, or delete actions on scenes. A warning message should be displayed instead.",
+  "severity": "High",
+  "platform": "Both",
+  "environment": "Both"
+}
