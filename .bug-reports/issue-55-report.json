@@ -1,0 +1,20 @@
+{
+  "title": "Zone data remains visible on dashboard after controller deletion",
+  "description": "After a controller is deleted from a DX site, the associated zone data continues to be displayed on the dashboard.",
+  "steps": [
+    "Launch the application.",
+    "Tap the menu icon in the top-left corner.",
+    "Tap 'Controller List'.",
+    "Tap on the listed controller.",
+    "Scroll down and tap 'Delete Controller'.",
+    "Confirm deletion by tapping 'DELETE' in the dialog box.",
+    "Tap the back arrow to return to the main menu.",
+    "Tap the close (X) icon to return to the Dashboard.",
+    "Observe the dashboard, noting that the zone data for the deleted controller is still visible."
+  ],
+  "actual": "Zone data for a deleted controller remains visible on the dashboard.",
+  "expected": "Zone data for a deleted controller should be removed from the dashboard.",
+  "severity": "High",
+  "platform": "Android",
+  "environment": "Network"
+}
