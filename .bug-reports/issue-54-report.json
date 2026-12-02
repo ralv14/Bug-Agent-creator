@@ -1,0 +1,27 @@
+{
+  "title": "Application displays \"Unable to connect to controller\" error repeatedly despite controller being online",
+  "description": "The application fails to connect to the controller and repeatedly shows an \"Unable to connect to controller\" error message, even when the controller is online.",
+  "steps": [
+    "Open the Luxor application.",
+    "Tap the hamburger menu icon in the top-left corner.",
+    "Tap 'Controller List'.",
+    "Tap on the listed controller.",
+    "Tap the 'Delete Controller' button.",
+    "Tap 'DELETE' on the confirmation dialog.",
+    "Tap the hamburger menu icon in the top-left corner.",
+    "Tap 'Controller List'.",
+    "Tap 'BACK'.",
+    "Tap the hamburger menu icon in the top-left corner.",
+    "Tap 'BACK'.",
+    "Observe the application attempting to connect to the controller.",
+    "An \"Unable to connect to controller\" dialog appears.",
+    "Tap 'CONTINUE OFFLINE'.",
+    "Observe the application attempting to connect again.",
+    "The \"Unable to connect to controller\" dialog reappears."
+  ],
+  "actual": "The application displays an \"Unable to connect to controller\" error message and prompts the user to retry or continue offline. Even after selecting 'CONTINUE OFFLINE', the application attempts to reconnect and the error message reappears.",
+  "expected": "The application should establish a connection to the controller or remain in offline mode as selected by the user without repeatedly showing the connection error.",
+  "severity": "High",
+  "platform": "Both",
+  "environment": "Cloud"
+}
