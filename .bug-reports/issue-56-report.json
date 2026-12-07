@@ -1,0 +1,15 @@
+{
+  "title": "Share invitation screen not displayed in Site Information",
+  "description": "When a user B attempts to view site information after user A has shared a site with them, the expected share invitation screen does not appear.",
+  "steps": [
+    "User A shares a site with User B.",
+    "User B navigates to the hamburger menu.",
+    "User B selects 'Site Information'.",
+    "Observe if the share invitation screen appears."
+  ],
+  "actual": "After User A shares a site with User B, User B does not see any share invitation screen when accessing the Site Information screen.",
+  "expected": "A share invitation screen should be displayed to User B after they access the Site Information screen.",
+  "severity": "High",
+  "platform": "Both",
+  "environment": "Cloud"
+}
