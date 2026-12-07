@@ -43,3 +43,4 @@ timestamp,bug_title,generation_time_s,upload_time_s,total_time_s
 2026-10-21T21:34:03.247Z,Restricted scenes can still be edited or deleted,0.0,1.5,1.5
 2026-10-21T22:01:25.727Z,Inconsistent behavior when changing accounts with a user without sites across Android and iOS,0.0,2.4,2.4
 2026-12-02T18:33:14.872Z,Zone data remains visible on dashboard after controller deletion,0.0,1.9,1.9
+2026-12-07T22:25:39.790Z,Share invitation screen not displayed in Site Information,0.0,0.4,0.4
